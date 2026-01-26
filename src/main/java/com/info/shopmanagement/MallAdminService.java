@@ -35,7 +35,6 @@ public class MallAdminService {
         this.password = password;
         this.role = role;
     }
-   
 
     public Integer getAdminId() {
 		return adminId;

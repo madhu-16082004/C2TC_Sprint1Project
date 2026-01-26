@@ -10,7 +10,6 @@ public class MallAdminController {
 
     @Autowired
     private MallAdminRepository repo;
-
     @GetMapping("/admin")
     public List<MallAdminService> getAllAdmins() {
         return repo.findAll();
