@@ -22,8 +22,7 @@ public class SecurityConfig {
                 .anyRequest().authenticated()
             );
 
-        // Add HTTP Basic authentication like this:
-        http.httpBasic(basic -> {}); // ✅ Empty lambda works in Spring Security 6
+        http.httpBasic(basic -> {}); 
 
         return http.build();
     }
