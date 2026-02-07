@@ -8,7 +8,9 @@ public interface MallAdminService {
 
     List<MallAdmin> getAllAdmins();
 
-    void deleteAdmin(Integer id);
-
     MallAdmin getAdminById(Integer id);
+
+    MallAdmin updateAdmin(Integer id, MallAdmin admin);
+
+    void deleteAdmin(Integer id);
 }
