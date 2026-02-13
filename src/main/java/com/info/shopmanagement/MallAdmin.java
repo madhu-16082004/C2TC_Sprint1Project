@@ -12,7 +12,7 @@ public class MallAdmin {
     private Integer adminId;
 
     @Column(nullable = false)
-    private String name;   
+    private String name;
 
     @Column(nullable = false, unique = true)
     private String email;
@@ -25,6 +25,15 @@ public class MallAdmin {
     private String role;
 
     public MallAdmin() {}
+
+    public MallAdmin(Integer adminId, String name, String email, String phone, String password, String role) {
+        this.adminId = adminId;
+        this.name = name;
+        this.email = email;
+        this.phone = phone;
+        this.password = password;
+        this.role = role;
+    }
 
     public Integer getAdminId() { return adminId; }
     public void setAdminId(Integer adminId) { this.adminId = adminId; }
